@@ -6,18 +6,21 @@
 
 - Ruby 2.6
 - Rails 5.2.2
+- RSpec
 
 ### フロントエンド
 
-未定。Railsでやるならば、Slim
+- Slim
+- Vue.js
+- Bulma
 
 ### DB
 
-- PostgreSQL（予定）
+- PostgreSQL
 
 ### インフラ
 
-- Heroku（予定）
+- Heroku
 
 ### 開発環境
 
@@ -27,5 +30,5 @@
 
 ### 連携サービス
 
-- CirCleCI
+- CircleCI
 - Sider
