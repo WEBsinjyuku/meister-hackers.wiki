@@ -26,7 +26,13 @@ bundle install
 yarn install
 ```
 
-### database を作成
+### database を作成、設定
+
+```
+rails db:create
+rails db:migrate
+rails db:seed
+```
 
 ## Rails Server起動
 
