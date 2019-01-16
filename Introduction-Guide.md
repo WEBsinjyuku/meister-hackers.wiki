@@ -17,13 +17,13 @@ rbenvを導入すると、rubyのインストールは楽です。
 ```
 $ brew install rbenv ruby-build
 $ rbenv install 2.6.0
-$ gem install bundler
 ```
 
 ### Railsほかツールを入れる
 
 ```
 bundle install
+yarn install
 ```
 
 ### database を作成
