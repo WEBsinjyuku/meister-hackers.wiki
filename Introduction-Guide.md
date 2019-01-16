@@ -1,6 +1,6 @@
 # 環境導入ガイド
 
-## ローカル環境
+## ローカル環境(T.B.D.)
 
 ## PostgreSQLのインストール
 
@@ -28,4 +28,4 @@ bundle install
 rails s
 ```
 
-## Docker環境
+## Docker環境(T.B.D.)
