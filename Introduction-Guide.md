@@ -2,7 +2,7 @@
 
 ## ローカル環境
 
-## PostgreSQLのインストール
+### PostgreSQLのインストール
 
 ```
 brew install postgres
@@ -34,7 +34,7 @@ rails db:migrate
 rails db:seed
 ```
 
-## Rails Server起動
+### Rails Server起動
 
 ```
 rails s
