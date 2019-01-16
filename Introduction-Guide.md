@@ -12,6 +12,14 @@ brew install postgres
 
 rubyのバージョンは2.6です（注意!!)
 
+rbenvを導入すると、rubyのインストールは楽です。
+
+```
+$ brew install rbenv ruby-build
+$ rbenv install 2.6.0
+$ gem install bundler
+```
+
 ### Railsほかツールを入れる
 
 ```
@@ -20,9 +28,7 @@ bundle install
 
 ### database を作成
 
-## 起動まで
-
-###  Railsサーバーの起動(Ctrl+Cで終了)
+## Rails Server起動
 
 ```
 rails s
