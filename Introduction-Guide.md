@@ -71,9 +71,9 @@ $ docker-compse ps
 bundle install, yarn install, rails:db:createを実行する必要あり。
 
 ```
-$ docker-compse run rails bundle install
-$ docker-compse run rails yarn install
-$ docker-compse run rails rails db:create
+$ docker-compose run rails bundle install
+$ docker-compose run rails yarn install
+$ docker-compose run rails rails db:create
 ```
 
 もう一回立ち上げる。
