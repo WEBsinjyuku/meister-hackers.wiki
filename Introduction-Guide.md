@@ -88,3 +88,8 @@ $ docker-compose ps
 ```
 http://localhost:3000
 ```
+
+起動中のdocker環境内に入る (edit by hirata)
+```
+docker-compose exec rails bash
+```
