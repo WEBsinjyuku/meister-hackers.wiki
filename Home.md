@@ -6,4 +6,4 @@ Welcome to the github-open-products wiki!
 - 内部仕様 [Inner Spec](https://github.com/WEBsinjyuku/github-open-products/wiki/Inner-Spec)
 - 開発環境導入ガイド [Introduction Guide](https://github.com/WEBsinjyuku/github-open-products/wiki/Introduction-Guide)
 - 機能仕様
-  - [ShowProjectList | 一覧表示画面](https://github.com/WEBsinjyuku/github-open-products/wiki/Func-Spac_ShowProjectList)
+  - [ShowProjectList | 一覧表示画面](https://github.com/WEBsinjyuku/github-open-products/wiki/Func-Spec_ShowProjectList)
