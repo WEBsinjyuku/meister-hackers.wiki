@@ -1,4 +1,4 @@
-# 一覧表示機能（ShowProjectList）
+# 一覧表示機能（index）
 
 ## 画面レイアウト
 ![ShowProjectList_Ver1.2](https://user-images.githubusercontent.com/40923242/51783986-b73b6200-2185-11e9-921c-b367c1f22992.png)
