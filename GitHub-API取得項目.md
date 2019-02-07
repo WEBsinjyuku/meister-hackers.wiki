@@ -3,10 +3,8 @@
 
 GitHubの項目名で記述。
 * language
-
-
-
 * topics
 * description
 * stargazers_count
 * Collaboratorsを集計
+　Collaboratorsの取得にはBasic認証を行う必要があるらしい。
